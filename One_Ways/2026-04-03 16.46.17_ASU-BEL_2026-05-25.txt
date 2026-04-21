@@ -1,0 +1,699 @@
+{
+  "search_metadata": {
+    "id": "search_mpO7djkNqos8aoExJvAPE9xq",
+    "status": "Success",
+    "created_at": "2026-04-03T22:52:35Z",
+    "request_time_taken": 0.61,
+    "parsing_time_taken": 0.01,
+    "total_time_taken": 0.62,
+    "request_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTA1LTI1agcIARIDQVNVcgcIARIDQkVMQAFIAXABggELCP___________wGYAQI&hl=en&gl=pe&curr=USD",
+    "html_url": "https://www.searchapi.io/api/v1/searches/search_mpO7djkNqos8aoExJvAPE9xq.html",
+    "json_url": "https://www.searchapi.io/api/v1/searches/search_mpO7djkNqos8aoExJvAPE9xq"
+  },
+  "search_parameters": {
+    "engine": "google_flights",
+    "departure_id": "ASU",
+    "arrival_id": "BEL",
+    "currency": "USD",
+    "hl": "en",
+    "gl": "pe",
+    "outbound_date": "2026-05-25",
+    "flight_type": "one_way",
+    "travel_class": "economy",
+    "stops": "any",
+    "adults": "1",
+    "children": "0",
+    "infants_in_seat": "0",
+    "infants_on_lap": "0"
+  },
+  "other_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Silvio Pettirossi International Airport",
+            "id": "ASU",
+            "date": "2026-05-25",
+            "time": "18:30"
+          },
+          "arrival_airport": {
+            "name": "São Paulo/Guarulhos–Governor André Franco Montoro International Airport",
+            "id": "GRU",
+            "date": "2026-05-25",
+            "time": "20:35"
+          },
+          "duration": 125,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 1301",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 118 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 118
+          }
+        },
+        {
+          "departure_airport": {
+            "name": "São Paulo/Guarulhos–Governor André Franco Montoro International Airport",
+            "id": "GRU",
+            "date": "2026-05-25",
+            "time": "22:25"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional de Belém",
+            "id": "BEL",
+            "date": "2026-05-26",
+            "time": "02:05"
+          },
+          "duration": 220,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 3872",
+          "is_overnight": true,
+          "is_often_delayed": true,
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 204 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 204
+          }
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 110,
+          "name": "São Paulo/Guarulhos–Governor André Franco Montoro International Airport",
+          "id": "GRU"
+        }
+      ],
+      "total_duration": 455,
+      "carbon_emissions": {
+        "this_flight": 323000,
+        "typical_for_this_route": 387000,
+        "difference_percent": -17,
+        "lowest_route": 355000
+      },
+      "price": 227,
+      "type": "One way",
+      "extensions": [
+        "Bag and fare conditions depend on the return flight"
+      ],
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "booking_token": "WyJDalJJUVdFdE4yaEdRVVZ0TTJkQlNIUXhaSGRDUnkwdExTMHRMUzB0YjNsamFXa3hORUZCUVVGQlIyNVJVa3hOVGtWME4xVkJFZzFNUVRFek1ERjhURUV6T0RjeUdnc0lqN0VCRUFJYUExVlRSRGdjY0kreEFRPT0iLFtbIkFTVSIsIjIwMjYtMDUtMjUiLCJHUlUiLG51bGwsIkxBIiwiMTMwMSJdLFsiR1JVIiwiMjAyNi0wNS0yNSIsIkJFTCIsbnVsbCwiTEEiLCIzODcyIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Silvio Pettirossi International Airport",
+            "id": "ASU",
+            "date": "2026-05-25",
+            "time": "09:45"
+          },
+          "arrival_airport": {
+            "name": "Aeroparque Internacional Jorge Newbery",
+            "id": "AEP",
+            "date": "2026-05-25",
+            "time": "11:40"
+          },
+          "duration": 115,
+          "airplane": "Boeing 737",
+          "airline": "Aerolineas Argentinas",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AR.png",
+          "travel_class": "Economy",
+          "flight_number": "AR 1341",
+          "ticket_also_sold_by": [
+            "LATAM"
+          ],
+          "extensions": [
+            "Seat type Average Legroom",
+            "Legroom 30 inches",
+            "Carbon emission: 155 kg"
+          ],
+          "detected_extensions": {
+            "seat_type": "Average Legroom",
+            "legroom_short": "30 in",
+            "legroom_long": "30 inches",
+            "carbon_emission": 155
+          }
+        },
+        {
+          "departure_airport": {
+            "name": "Aeroparque Internacional Jorge Newbery",
+            "id": "AEP",
+            "date": "2026-05-25",
+            "time": "14:15"
+          },
+          "arrival_airport": {
+            "name": "São Paulo/Guarulhos–Governor André Franco Montoro International Airport",
+            "id": "GRU",
+            "date": "2026-05-25",
+            "time": "17:00"
+          },
+          "duration": 165,
+          "airplane": "Boeing 737",
+          "airline": "Aerolineas Argentinas",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AR.png",
+          "travel_class": "Economy",
+          "flight_number": "AR 1246",
+          "is_often_delayed": true,
+          "extensions": [
+            "Seat type Average Legroom",
+            "Legroom 30 inches",
+            "Carbon emission: 163 kg"
+          ],
+          "detected_extensions": {
+            "seat_type": "Average Legroom",
+            "legroom_short": "30 in",
+            "legroom_long": "30 inches",
+            "carbon_emission": 163
+          }
+        },
+        {
+          "departure_airport": {
+            "name": "São Paulo/Guarulhos–Governor André Franco Montoro International Airport",
+            "id": "GRU",
+            "date": "2026-05-25",
+            "time": "18:45"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional de Belém",
+            "id": "BEL",
+            "date": "2026-05-25",
+            "time": "22:25"
+          },
+          "duration": 220,
+          "airplane": "Airbus A321",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 3232",
+          "ticket_also_sold_by": [
+            "Aerolineas Argentinas"
+          ],
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 205 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 205
+          }
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 155,
+          "name": "Aeroparque Internacional Jorge Newbery",
+          "id": "AEP"
+        },
+        {
+          "duration": 105,
+          "name": "São Paulo/Guarulhos–Governor André Franco Montoro International Airport",
+          "id": "GRU"
+        }
+      ],
+      "total_duration": 760,
+      "carbon_emissions": {
+        "this_flight": 525000,
+        "typical_for_this_route": 387000,
+        "difference_percent": 36,
+        "lowest_route": 355000
+      },
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJUVdFdE4yaEdRVVZ0TTJkQlNIUXhaSGRDUnkwdExTMHRMUzB0YjNsamFXa3hORUZCUVVGQlIyNVJVa3hOVGtWME4xVkJFaFJCVWpFek5ERjhRVkl4TWpRMmZFeEJNekl6TWpnYyIsW1siQVNVIiwiMjAyNi0wNS0yNSIsIkFFUCIsbnVsbCwiQVIiLCIxMzQxIl0sWyJBRVAiLCIyMDI2LTA1LTI1IiwiR1JVIixudWxsLCJBUiIsIjEyNDYiXSxbIkdSVSIsIjIwMjYtMDUtMjUiLCJCRUwiLG51bGwsIkxBIiwiMzIzMiJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Silvio Pettirossi International Airport",
+            "id": "ASU",
+            "date": "2026-05-25",
+            "time": "12:05"
+          },
+          "arrival_airport": {
+            "name": "São Paulo/Guarulhos–Governor André Franco Montoro International Airport",
+            "id": "GRU",
+            "date": "2026-05-25",
+            "time": "14:05"
+          },
+          "duration": 120,
+          "airplane": "Boeing 737",
+          "airline": "Gol",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/G3.png",
+          "travel_class": "Economy",
+          "flight_number": "G3 7481",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Average Legroom",
+            "Legroom 30 inches",
+            "Carbon emission: 113 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Average Legroom",
+            "legroom_short": "30 in",
+            "legroom_long": "30 inches",
+            "carbon_emission": 113
+          }
+        },
+        {
+          "departure_airport": {
+            "name": "São Paulo/Guarulhos–Governor André Franco Montoro International Airport",
+            "id": "GRU",
+            "date": "2026-05-25",
+            "time": "16:45"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional de Brasília Presidente Juscelino Kubitschek",
+            "id": "BSB",
+            "date": "2026-05-25",
+            "time": "18:30"
+          },
+          "duration": 105,
+          "airplane": "Boeing 737",
+          "airline": "Gol",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/G3.png",
+          "travel_class": "Economy",
+          "flight_number": "G3 1458",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Average Legroom",
+            "Legroom 30 inches",
+            "Carbon emission: 94 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Average Legroom",
+            "legroom_short": "30 in",
+            "legroom_long": "30 inches",
+            "carbon_emission": 94
+          }
+        },
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional de Brasília Presidente Juscelino Kubitschek",
+            "id": "BSB",
+            "date": "2026-05-25",
+            "time": "21:30"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional de Belém",
+            "id": "BEL",
+            "date": "2026-05-25",
+            "time": "23:55"
+          },
+          "duration": 145,
+          "airplane": "Boeing 737",
+          "airline": "Gol",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/G3.png",
+          "travel_class": "Economy",
+          "flight_number": "G3 1732",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Average Legroom",
+            "Legroom 30 inches",
+            "Carbon emission: 146 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Average Legroom",
+            "legroom_short": "30 in",
+            "legroom_long": "30 inches",
+            "carbon_emission": 146
+          }
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 160,
+          "name": "São Paulo/Guarulhos–Governor André Franco Montoro International Airport",
+          "id": "GRU"
+        },
+        {
+          "duration": 180,
+          "name": "Aeroporto Internacional de Brasília Presidente Juscelino Kubitschek",
+          "id": "BSB"
+        }
+      ],
+      "total_duration": 710,
+      "carbon_emissions": {
+        "this_flight": 355000,
+        "typical_for_this_route": 387000,
+        "difference_percent": -8,
+        "lowest_route": 355000
+      },
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/G3.png",
+      "booking_token": "WyJDalJJUVdFdE4yaEdRVVZ0TTJkQlNIUXhaSGRDUnkwdExTMHRMUzB0YjNsamFXa3hORUZCUVVGQlIyNVJVa3hOVGtWME4xVkJFaFJITXpjME9ERjhSek14TkRVNGZFY3pNVGN6TWpnYyIsW1siQVNVIiwiMjAyNi0wNS0yNSIsIkdSVSIsbnVsbCwiRzMiLCI3NDgxIl0sWyJHUlUiLCIyMDI2LTA1LTI1IiwiQlNCIixudWxsLCJHMyIsIjE0NTgiXSxbIkJTQiIsIjIwMjYtMDUtMjUiLCJCRUwiLG51bGwsIkczIiwiMTczMiJdXV0="
+    }
+  ],
+  "price_insights": {
+    "lowest_price": 227,
+    "price_level": "high",
+    "typical_price_range": {
+      "low_price": 200,
+      "high_price": 270
+    },
+    "price_history": [
+      {
+        "price": 213,
+        "iso_date": "2026-03-16T03:00:00Z"
+      },
+      {
+        "price": 212,
+        "iso_date": "2026-03-17T03:00:00Z"
+      },
+      {
+        "price": 213,
+        "iso_date": "2026-03-18T03:00:00Z"
+      },
+      {
+        "price": 224,
+        "iso_date": "2026-03-19T03:00:00Z"
+      },
+      {
+        "price": 221,
+        "iso_date": "2026-03-20T03:00:00Z"
+      },
+      {
+        "price": 223,
+        "iso_date": "2026-03-21T03:00:00Z"
+      },
+      {
+        "price": 223,
+        "iso_date": "2026-03-22T03:00:00Z"
+      },
+      {
+        "price": 223,
+        "iso_date": "2026-03-23T03:00:00Z"
+      },
+      {
+        "price": 223,
+        "iso_date": "2026-03-24T03:00:00Z"
+      },
+      {
+        "price": 223,
+        "iso_date": "2026-03-25T03:00:00Z"
+      },
+      {
+        "price": 224,
+        "iso_date": "2026-03-26T03:00:00Z"
+      },
+      {
+        "price": 220,
+        "iso_date": "2026-03-27T03:00:00Z"
+      },
+      {
+        "price": 226,
+        "iso_date": "2026-03-28T03:00:00Z"
+      },
+      {
+        "price": 227,
+        "iso_date": "2026-03-29T03:00:00Z"
+      },
+      {
+        "price": 227,
+        "iso_date": "2026-03-30T03:00:00Z"
+      },
+      {
+        "price": 225,
+        "iso_date": "2026-03-31T03:00:00Z"
+      },
+      {
+        "price": 227,
+        "iso_date": "2026-04-01T03:00:00Z"
+      },
+      {
+        "price": 227,
+        "iso_date": "2026-04-02T03:00:00Z"
+      },
+      {
+        "price": 227,
+        "iso_date": "2026-04-03T03:00:00Z"
+      }
+    ]
+  },
+  "airports": [
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "ASU",
+            "name": "Silvio Pettirossi International Airport"
+          },
+          "city": "Asunción",
+          "country": "Paraguay",
+          "country_code": "PY",
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnTrcOhDk5jjEz4rhV5qHDfZO633HvYINzZHJVIP8BO2qd1r3xwUlLYaiEw3ISI9Qbizr7r-DqHxEajQ",
+          "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQckonR8Hxg94qCS2dDUZ-g8BjNyjg3CAr8byS7S9EvxgqFWUqTWP3gHsno6Ni5XKJCMnNdSyhlsvF7Zk-9HHSeI-fjLkTDSGEjeTVbXl4"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "BEL",
+            "name": "Aeroporto Internacional de Belém"
+          },
+          "city": "Belém",
+          "country": "Brazil",
+          "country_code": "BR",
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8dufTI9sLaB7g9CRuPyvNCcxWGmKSz7pSawfsgcsH3aRCeo_LEqMOc27bYxhg5xbtcNdZr8ZU3WyE-w",
+          "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3gLySymBAFFz6EdmmiADkGm80V_of6ERHzff6gnDMfQE2AT-lRH5phJ-0iZLuGR1t8sJa7aUHPm6GXmt3NLW_br8AHOnoL_a46JWng4M"
+        }
+      ]
+    }
+  ],
+  "airlines": {
+    "alliances": [
+      {
+        "code": "ONEWORLD",
+        "name": "Oneworld"
+      },
+      {
+        "code": "SKYTEAM",
+        "name": "SkyTeam"
+      },
+      {
+        "code": "STAR_ALLIANCE",
+        "name": "Star Alliance"
+      }
+    ],
+    "airlines": [
+      {
+        "code": "AR",
+        "name": "Aerolineas Argentinas"
+      },
+      {
+        "code": "AM",
+        "name": "Aeromexico"
+      },
+      {
+        "code": "AV",
+        "name": "Avianca"
+      },
+      {
+        "code": "CM",
+        "name": "COPA"
+      },
+      {
+        "code": "EK",
+        "name": "Emirates"
+      },
+      {
+        "code": "G3",
+        "name": "Gol"
+      },
+      {
+        "code": "KL",
+        "name": "KLM"
+      },
+      {
+        "code": "LA",
+        "name": "LATAM"
+      }
+    ],
+    "hubs": [
+      {
+        "code": "CNF",
+        "name": "Belo Horizonte"
+      },
+      {
+        "code": "BOG",
+        "name": "Bogotá"
+      },
+      {
+        "code": "BSB",
+        "name": "Brasília"
+      },
+      {
+        "code": "AEP",
+        "name": "Buenos Aires"
+      },
+      {
+        "code": "VCP",
+        "name": "Campinas"
+      },
+      {
+        "code": "CGR",
+        "name": "Campo Grande"
+      },
+      {
+        "code": "CGB",
+        "name": "Cuiabá"
+      },
+      {
+        "code": "CWB",
+        "name": "Curitiba"
+      },
+      {
+        "code": "FOR",
+        "name": "Fortaleza"
+      },
+      {
+        "code": "GYN",
+        "name": "Goiânia"
+      },
+      {
+        "code": "JDO",
+        "name": "Juazeiro do Norte"
+      },
+      {
+        "code": "LIM",
+        "name": "Lima"
+      },
+      {
+        "code": "MCP",
+        "name": "Macapá"
+      },
+      {
+        "code": "MCZ",
+        "name": "Maceió"
+      },
+      {
+        "code": "MAO",
+        "name": "Manaus"
+      },
+      {
+        "code": "PTY",
+        "name": "Panama City"
+      },
+      {
+        "code": "REC",
+        "name": "Recife"
+      },
+      {
+        "code": "GIG",
+        "name": "Rio de Janeiro"
+      },
+      {
+        "code": "SDU",
+        "name": "Rio de Janeiro"
+      },
+      {
+        "code": "SSA",
+        "name": "Salvador"
+      },
+      {
+        "code": "SCL",
+        "name": "Santiago"
+      },
+      {
+        "code": "CGH",
+        "name": "São Paulo"
+      },
+      {
+        "code": "GRU",
+        "name": "São Paulo"
+      },
+      {
+        "code": "THE",
+        "name": "Teresina"
+      }
+    ]
+  },
+  "baggage_allowance_links": [
+    {
+      "airline_code": "AR",
+      "airline": "Aerolineas Argentinas",
+      "url": "https://www.aerolineas.com.ar/en-ar/Baggage-allowance"
+    },
+    {
+      "airline_code": "G3",
+      "airline": "Gol",
+      "url": "https://www.voegol.com.br/en/information/travel-worry-free/checked-and-carry-on-baggage"
+    },
+    {
+      "airline_code": "LA",
+      "airline": "LATAM",
+      "url": "https://www.latam.com/en_us/travel-information/baggage/checked-baggage/"
+    }
+  ],
+  "passenger_assistance_links": [
+    {
+      "airline_code": "LA",
+      "airline": "LATAM",
+      "url": "https://www.latamairlines.com/us/en/help-center/faq/special-needs"
+    },
+    {
+      "airline_code": "AR",
+      "airline": "Aerolineas Argentinas",
+      "url": "https://www.aerolineas.com.ar/en-ar/availableservices"
+    },
+    {
+      "airline_code": "G3",
+      "airline": "Gol",
+      "url": "https://www.voegol.com.br/en/information/special-assistance"
+    }
+  ]
+}

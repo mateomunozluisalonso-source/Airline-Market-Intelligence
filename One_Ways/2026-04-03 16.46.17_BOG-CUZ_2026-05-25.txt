@@ -1,0 +1,1391 @@
+{
+  "search_metadata": {
+    "id": "search_jOZRYa4201HBOrj33klD6mVx",
+    "status": "Success",
+    "created_at": "2026-04-03T22:18:23Z",
+    "request_time_taken": 0.65,
+    "parsing_time_taken": 0.0,
+    "total_time_taken": 0.65,
+    "request_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTA1LTI1agcIARIDQk9HcgcIARIDQ1VaQAFIAXABggELCP___________wGYAQI&hl=en&gl=pe&curr=USD",
+    "html_url": "https://www.searchapi.io/api/v1/searches/search_jOZRYa4201HBOrj33klD6mVx.html",
+    "json_url": "https://www.searchapi.io/api/v1/searches/search_jOZRYa4201HBOrj33klD6mVx"
+  },
+  "search_parameters": {
+    "engine": "google_flights",
+    "departure_id": "BOG",
+    "arrival_id": "CUZ",
+    "currency": "USD",
+    "hl": "en",
+    "gl": "pe",
+    "outbound_date": "2026-05-25",
+    "flight_type": "one_way",
+    "travel_class": "economy",
+    "stops": "any",
+    "adults": "1",
+    "children": "0",
+    "infants_in_seat": "0",
+    "infants_on_lap": "0"
+  },
+  "best_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "El Dorado International Airport",
+            "id": "BOG",
+            "date": "2026-05-25",
+            "time": "11:55"
+          },
+          "arrival_airport": {
+            "name": "New Jorge Chávez International Airport",
+            "id": "LIM",
+            "date": "2026-05-25",
+            "time": "15:00"
+          },
+          "duration": 185,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 4906",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 164 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 164
+          }
+        },
+        {
+          "departure_airport": {
+            "name": "New Jorge Chávez International Airport",
+            "id": "LIM",
+            "date": "2026-05-25",
+            "time": "18:15"
+          },
+          "arrival_airport": {
+            "name": "Alejandro Velasco Astete International Airport",
+            "id": "CUZ",
+            "date": "2026-05-25",
+            "time": "19:40"
+          },
+          "duration": 85,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 2217",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 70 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 70
+          }
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 195,
+          "name": "New Jorge Chávez International Airport",
+          "id": "LIM"
+        }
+      ],
+      "total_duration": 465,
+      "carbon_emissions": {
+        "this_flight": 234000,
+        "typical_for_this_route": 231000,
+        "difference_percent": 1,
+        "lowest_route": 234000
+      },
+      "price": 350,
+      "type": "One way",
+      "extensions": [
+        "Bag and fare conditions depend on the return flight"
+      ],
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "booking_token": "WyJDalJJWjJwc09ETTFXR1ZWYnpoQlJrbFRORUZDUnkwdExTMHRMUzB0TFhsc2Iyd3hNRUZCUVVGQlIyNVJVRXhCUVVWa1dtOUJFZzFNUVRRNU1EWjhURUV5TWpFM0dnc0kvcEFDRUFJYUExVlRSRGdjY1A2UUFnPT0iLFtbIkJPRyIsIjIwMjYtMDUtMjUiLCJMSU0iLG51bGwsIkxBIiwiNDkwNiJdLFsiTElNIiwiMjAyNi0wNS0yNSIsIkNVWiIsbnVsbCwiTEEiLCIyMjE3Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "El Dorado International Airport",
+            "id": "BOG",
+            "date": "2026-05-25",
+            "time": "17:15"
+          },
+          "arrival_airport": {
+            "name": "New Jorge Chávez International Airport",
+            "id": "LIM",
+            "date": "2026-05-25",
+            "time": "20:20"
+          },
+          "duration": 185,
+          "airplane": "Airbus A319",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 2387",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 29 inches",
+            "Carbon emission: 184 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "29 in",
+            "legroom_long": "29 inches",
+            "carbon_emission": 184
+          }
+        },
+        {
+          "departure_airport": {
+            "name": "New Jorge Chávez International Airport",
+            "id": "LIM",
+            "date": "2026-05-25",
+            "time": "22:00"
+          },
+          "arrival_airport": {
+            "name": "Alejandro Velasco Astete International Airport",
+            "id": "CUZ",
+            "date": "2026-05-25",
+            "time": "23:25"
+          },
+          "duration": 85,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 2221",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 70 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 70
+          }
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 100,
+          "name": "New Jorge Chávez International Airport",
+          "id": "LIM"
+        }
+      ],
+      "total_duration": 370,
+      "carbon_emissions": {
+        "this_flight": 255000,
+        "typical_for_this_route": 231000,
+        "difference_percent": 10,
+        "lowest_route": 234000
+      },
+      "price": 350,
+      "type": "One way",
+      "extensions": [
+        "Bag and fare conditions depend on the return flight"
+      ],
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "booking_token": "WyJDalJJWjJwc09ETTFXR1ZWYnpoQlJrbFRORUZDUnkwdExTMHRMUzB0TFhsc2Iyd3hNRUZCUVVGQlIyNVJVRXhCUVVWa1dtOUJFZzFNUVRJek9EZDhURUV5TWpJeEdnc0kvcEFDRUFJYUExVlRSRGdjY1A2UUFnPT0iLFtbIkJPRyIsIjIwMjYtMDUtMjUiLCJMSU0iLG51bGwsIkxBIiwiMjM4NyJdLFsiTElNIiwiMjAyNi0wNS0yNSIsIkNVWiIsbnVsbCwiTEEiLCIyMjIxIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "El Dorado International Airport",
+            "id": "BOG",
+            "date": "2026-05-25",
+            "time": "18:30"
+          },
+          "arrival_airport": {
+            "name": "New Jorge Chávez International Airport",
+            "id": "LIM",
+            "date": "2026-05-25",
+            "time": "21:35"
+          },
+          "duration": 185,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 2396",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 164 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 164
+          }
+        },
+        {
+          "departure_airport": {
+            "name": "New Jorge Chávez International Airport",
+            "id": "LIM",
+            "date": "2026-05-25",
+            "time": "23:40"
+          },
+          "arrival_airport": {
+            "name": "Alejandro Velasco Astete International Airport",
+            "id": "CUZ",
+            "date": "2026-05-26",
+            "time": "01:00"
+          },
+          "duration": 80,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 2166",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 70 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 70
+          }
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 125,
+          "name": "New Jorge Chávez International Airport",
+          "id": "LIM"
+        }
+      ],
+      "total_duration": 390,
+      "carbon_emissions": {
+        "this_flight": 234000,
+        "typical_for_this_route": 231000,
+        "difference_percent": 1,
+        "lowest_route": 234000
+      },
+      "price": 350,
+      "type": "One way",
+      "extensions": [
+        "Bag and fare conditions depend on the return flight"
+      ],
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "booking_token": "WyJDalJJWjJwc09ETTFXR1ZWYnpoQlJrbFRORUZDUnkwdExTMHRMUzB0TFhsc2Iyd3hNRUZCUVVGQlIyNVJVRXhCUVVWa1dtOUJFZzFNUVRJek9UWjhURUV5TVRZMkdnc0kvcEFDRUFJYUExVlRSRGdjY1A2UUFnPT0iLFtbIkJPRyIsIjIwMjYtMDUtMjUiLCJMSU0iLG51bGwsIkxBIiwiMjM5NiJdLFsiTElNIiwiMjAyNi0wNS0yNSIsIkNVWiIsbnVsbCwiTEEiLCIyMTY2Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "El Dorado International Airport",
+            "id": "BOG",
+            "date": "2026-05-25",
+            "time": "08:00"
+          },
+          "arrival_airport": {
+            "name": "Alejandro Velasco Astete International Airport",
+            "id": "CUZ",
+            "date": "2026-05-25",
+            "time": "11:20"
+          },
+          "duration": 200,
+          "airplane": "Airbus A320neo",
+          "airline": "Avianca",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
+          "travel_class": "Economy",
+          "flight_number": "AV 105",
+          "is_often_delayed": true,
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 154 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 154
+          }
+        }
+      ],
+      "total_duration": 200,
+      "carbon_emissions": {
+        "this_flight": 154000,
+        "typical_for_this_route": 231000,
+        "difference_percent": -33,
+        "lowest_route": 234000
+      },
+      "price": 367,
+      "type": "One way",
+      "extensions": [
+        "Bag and fare conditions depend on the return flight"
+      ],
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
+      "booking_token": "WyJDalJJWjJwc09ETTFXR1ZWYnpoQlJrbFRORUZDUnkwdExTMHRMUzB0TFhsc2Iyd3hNRUZCUVVGQlIyNVJVRXhCUVVWa1dtOUJFZ1ZCVmpFd05Sb0xDTHllQWhBQ0dnTlZVMFE0SEhDOG5nST0iLFtbIkJPRyIsIjIwMjYtMDUtMjUiLCJDVVoiLG51bGwsIkFWIiwiMTA1Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "El Dorado International Airport",
+            "id": "BOG",
+            "date": "2026-05-25",
+            "time": "05:00"
+          },
+          "arrival_airport": {
+            "name": "New Jorge Chávez International Airport",
+            "id": "LIM",
+            "date": "2026-05-25",
+            "time": "08:05"
+          },
+          "duration": 185,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 2942",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 164 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 164
+          }
+        },
+        {
+          "departure_airport": {
+            "name": "New Jorge Chávez International Airport",
+            "id": "LIM",
+            "date": "2026-05-25",
+            "time": "09:45"
+          },
+          "arrival_airport": {
+            "name": "Alejandro Velasco Astete International Airport",
+            "id": "CUZ",
+            "date": "2026-05-25",
+            "time": "11:10"
+          },
+          "duration": 85,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 2077",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 70 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 70
+          }
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 100,
+          "name": "New Jorge Chávez International Airport",
+          "id": "LIM"
+        }
+      ],
+      "total_duration": 370,
+      "carbon_emissions": {
+        "this_flight": 234000,
+        "typical_for_this_route": 231000,
+        "difference_percent": 1,
+        "lowest_route": 234000
+      },
+      "price": 379,
+      "type": "One way",
+      "extensions": [
+        "Bag and fare conditions depend on the return flight"
+      ],
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "booking_token": "WyJDalJJWjJwc09ETTFXR1ZWYnpoQlJrbFRORUZDUnkwdExTMHRMUzB0TFhsc2Iyd3hNRUZCUVVGQlIyNVJVRXhCUVVWa1dtOUJFZzFNUVRJNU5ESjhURUV5TURjM0dnc0l2NmNDRUFJYUExVlRSRGdjY0wrbkFnPT0iLFtbIkJPRyIsIjIwMjYtMDUtMjUiLCJMSU0iLG51bGwsIkxBIiwiMjk0MiJdLFsiTElNIiwiMjAyNi0wNS0yNSIsIkNVWiIsbnVsbCwiTEEiLCIyMDc3Il1dXQ=="
+    }
+  ],
+  "other_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "El Dorado International Airport",
+            "id": "BOG",
+            "date": "2026-05-25",
+            "time": "05:00"
+          },
+          "arrival_airport": {
+            "name": "New Jorge Chávez International Airport",
+            "id": "LIM",
+            "date": "2026-05-25",
+            "time": "08:05"
+          },
+          "duration": 185,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 2942",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 164 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 164
+          }
+        },
+        {
+          "departure_airport": {
+            "name": "New Jorge Chávez International Airport",
+            "id": "LIM",
+            "date": "2026-05-25",
+            "time": "10:30"
+          },
+          "arrival_airport": {
+            "name": "Alfredo Rodriguez Ballon International Airport",
+            "id": "AQP",
+            "date": "2026-05-25",
+            "time": "12:05"
+          },
+          "duration": 95,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 2109",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 83 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 83
+          }
+        },
+        {
+          "departure_airport": {
+            "name": "Alfredo Rodriguez Ballon International Airport",
+            "id": "AQP",
+            "date": "2026-05-25",
+            "time": "14:00"
+          },
+          "arrival_airport": {
+            "name": "Alejandro Velasco Astete International Airport",
+            "id": "CUZ",
+            "date": "2026-05-25",
+            "time": "14:55"
+          },
+          "duration": 55,
+          "airplane": "Airbus A319",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 2321",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 29 inches",
+            "Carbon emission: 65 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "29 in",
+            "legroom_long": "29 inches",
+            "carbon_emission": 65
+          }
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 145,
+          "name": "New Jorge Chávez International Airport",
+          "id": "LIM"
+        },
+        {
+          "duration": 115,
+          "name": "Alfredo Rodriguez Ballon International Airport",
+          "id": "AQP"
+        }
+      ],
+      "total_duration": 595,
+      "carbon_emissions": {
+        "this_flight": 313000,
+        "typical_for_this_route": 231000,
+        "difference_percent": 35,
+        "lowest_route": 234000
+      },
+      "price": 350,
+      "type": "One way",
+      "extensions": [
+        "Bag and fare conditions depend on the return flight"
+      ],
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "booking_token": "WyJDalJJWjJwc09ETTFXR1ZWYnpoQlJrbFRORUZDUnkwdExTMHRMUzB0TFhsc2Iyd3hNRUZCUVVGQlIyNVJVRXhCUVVWa1dtOUJFaFJNUVRJNU5ESjhURUV5TVRBNWZFeEJNak15TVJvTENQNlFBaEFDR2dOVlUwUTRISEQra0FJPSIsW1siQk9HIiwiMjAyNi0wNS0yNSIsIkxJTSIsbnVsbCwiTEEiLCIyOTQyIl0sWyJMSU0iLCIyMDI2LTA1LTI1IiwiQVFQIixudWxsLCJMQSIsIjIxMDkiXSxbIkFRUCIsIjIwMjYtMDUtMjUiLCJDVVoiLG51bGwsIkxBIiwiMjMyMSJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "El Dorado International Airport",
+            "id": "BOG",
+            "date": "2026-05-25",
+            "time": "05:00"
+          },
+          "arrival_airport": {
+            "name": "New Jorge Chávez International Airport",
+            "id": "LIM",
+            "date": "2026-05-25",
+            "time": "08:05"
+          },
+          "duration": 185,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 2942",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 164 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 164
+          }
+        },
+        {
+          "departure_airport": {
+            "name": "New Jorge Chávez International Airport",
+            "id": "LIM",
+            "date": "2026-05-25",
+            "time": "11:40"
+          },
+          "arrival_airport": {
+            "name": "Alfredo Rodriguez Ballon International Airport",
+            "id": "AQP",
+            "date": "2026-05-25",
+            "time": "13:15"
+          },
+          "duration": 95,
+          "airplane": "Airbus A319",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 2111",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 29 inches",
+            "Carbon emission: 95 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "29 in",
+            "legroom_long": "29 inches",
+            "carbon_emission": 95
+          }
+        },
+        {
+          "departure_airport": {
+            "name": "Alfredo Rodriguez Ballon International Airport",
+            "id": "AQP",
+            "date": "2026-05-25",
+            "time": "14:00"
+          },
+          "arrival_airport": {
+            "name": "Alejandro Velasco Astete International Airport",
+            "id": "CUZ",
+            "date": "2026-05-25",
+            "time": "14:55"
+          },
+          "duration": 55,
+          "airplane": "Airbus A319",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 2321",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 29 inches",
+            "Carbon emission: 65 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "29 in",
+            "legroom_long": "29 inches",
+            "carbon_emission": 65
+          }
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 215,
+          "name": "New Jorge Chávez International Airport",
+          "id": "LIM"
+        },
+        {
+          "duration": 45,
+          "name": "Alfredo Rodriguez Ballon International Airport",
+          "id": "AQP"
+        }
+      ],
+      "total_duration": 595,
+      "carbon_emissions": {
+        "this_flight": 325000,
+        "typical_for_this_route": 231000,
+        "difference_percent": 41,
+        "lowest_route": 234000
+      },
+      "price": 350,
+      "type": "One way",
+      "extensions": [
+        "Bag and fare conditions depend on the return flight"
+      ],
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "booking_token": "WyJDalJJWjJwc09ETTFXR1ZWYnpoQlJrbFRORUZDUnkwdExTMHRMUzB0TFhsc2Iyd3hNRUZCUVVGQlIyNVJVRXhCUVVWa1dtOUJFaFJNUVRJNU5ESjhURUV5TVRFeGZFeEJNak15TVJvTENQNlFBaEFDR2dOVlUwUTRISEQra0FJPSIsW1siQk9HIiwiMjAyNi0wNS0yNSIsIkxJTSIsbnVsbCwiTEEiLCIyOTQyIl0sWyJMSU0iLCIyMDI2LTA1LTI1IiwiQVFQIixudWxsLCJMQSIsIjIxMTEiXSxbIkFRUCIsIjIwMjYtMDUtMjUiLCJDVVoiLG51bGwsIkxBIiwiMjMyMSJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "El Dorado International Airport",
+            "id": "BOG",
+            "date": "2026-05-25",
+            "time": "05:00"
+          },
+          "arrival_airport": {
+            "name": "New Jorge Chávez International Airport",
+            "id": "LIM",
+            "date": "2026-05-25",
+            "time": "08:05"
+          },
+          "duration": 185,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 2942",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 164 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 164
+          }
+        },
+        {
+          "departure_airport": {
+            "name": "New Jorge Chávez International Airport",
+            "id": "LIM",
+            "date": "2026-05-25",
+            "time": "12:35"
+          },
+          "arrival_airport": {
+            "name": "Alejandro Velasco Astete International Airport",
+            "id": "CUZ",
+            "date": "2026-05-25",
+            "time": "14:00"
+          },
+          "duration": 85,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 2120",
+          "extensions": [
+            "In-seat USB outlet",
+            "Stream video to own device",
+            "Wi-Fi for fee",
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 70 kg"
+          ],
+          "detected_extensions": {
+            "has_in_seat_usb_outlet": true,
+            "has_stream_video_to_own_device": true,
+            "wifi": "for fee",
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 70
+          }
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 270,
+          "name": "New Jorge Chávez International Airport",
+          "id": "LIM"
+        }
+      ],
+      "total_duration": 540,
+      "carbon_emissions": {
+        "this_flight": 234000,
+        "typical_for_this_route": 231000,
+        "difference_percent": 1,
+        "lowest_route": 234000
+      },
+      "price": 356,
+      "type": "One way",
+      "extensions": [
+        "Bag and fare conditions depend on the return flight"
+      ],
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "booking_token": "WyJDalJJWjJwc09ETTFXR1ZWYnpoQlJrbFRORUZDUnkwdExTMHRMUzB0TFhsc2Iyd3hNRUZCUVVGQlIyNVJVRXhCUVVWa1dtOUJFZzFNUVRJNU5ESjhURUV5TVRJd0dnc0kxcFVDRUFJYUExVlRSRGdjY05hVkFnPT0iLFtbIkJPRyIsIjIwMjYtMDUtMjUiLCJMSU0iLG51bGwsIkxBIiwiMjk0MiJdLFsiTElNIiwiMjAyNi0wNS0yNSIsIkNVWiIsbnVsbCwiTEEiLCIyMTIwIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "El Dorado International Airport",
+            "id": "BOG",
+            "date": "2026-05-25",
+            "time": "14:40"
+          },
+          "arrival_airport": {
+            "name": "Jose Maria Cordova International Airport",
+            "id": "MDE",
+            "date": "2026-05-25",
+            "time": "15:46"
+          },
+          "duration": 66,
+          "airplane": "Airbus A320",
+          "airline": "JetSMART",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/JA.png",
+          "travel_class": "Economy",
+          "flight_number": "JA 5142",
+          "extensions": [
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 48 kg"
+          ],
+          "detected_extensions": {
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 48
+          }
+        },
+        {
+          "departure_airport": {
+            "name": "Jose Maria Cordova International Airport",
+            "id": "MDE",
+            "date": "2026-05-25",
+            "time": "17:25"
+          },
+          "arrival_airport": {
+            "name": "New Jorge Chávez International Airport",
+            "id": "LIM",
+            "date": "2026-05-25",
+            "time": "20:35"
+          },
+          "duration": 190,
+          "airplane": "Airbus A320",
+          "airline": "JetSMART",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/JA.png",
+          "travel_class": "Economy",
+          "flight_number": "JA 7753",
+          "extensions": [
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 189 kg"
+          ],
+          "detected_extensions": {
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 189
+          }
+        },
+        {
+          "departure_airport": {
+            "name": "New Jorge Chávez International Airport",
+            "id": "LIM",
+            "date": "2026-05-26",
+            "time": "05:00"
+          },
+          "arrival_airport": {
+            "name": "Alejandro Velasco Astete International Airport",
+            "id": "CUZ",
+            "date": "2026-05-26",
+            "time": "06:25"
+          },
+          "duration": 85,
+          "airplane": "Airbus A320",
+          "airline": "JetSMART",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/JA.png",
+          "travel_class": "Economy",
+          "flight_number": "JA 7031",
+          "extensions": [
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 76 kg"
+          ],
+          "detected_extensions": {
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 76
+          }
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 99,
+          "name": "Jose Maria Cordova International Airport",
+          "id": "MDE"
+        },
+        {
+          "duration": 505,
+          "name": "New Jorge Chávez International Airport",
+          "id": "LIM",
+          "is_overnight": true
+        }
+      ],
+      "total_duration": 945,
+      "carbon_emissions": {
+        "this_flight": 314000,
+        "typical_for_this_route": 231000,
+        "difference_percent": 36,
+        "lowest_route": 234000
+      },
+      "price": 372,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/JA.png",
+      "booking_token": "WyJDalJJWjJwc09ETTFXR1ZWYnpoQlJrbFRORUZDUnkwdExTMHRMUzB0TFhsc2Iyd3hNRUZCUVVGQlIyNVJVRXhCUVVWa1dtOUJFaFJLUVRVeE5ESjhTa0UzTnpVemZFcEJOekF6TVJvTENQeWhBaEFDR2dOVlUwUTRISEQ4b1FJPSIsW1siQk9HIiwiMjAyNi0wNS0yNSIsIk1ERSIsbnVsbCwiSkEiLCI1MTQyIl0sWyJNREUiLCIyMDI2LTA1LTI1IiwiTElNIixudWxsLCJKQSIsIjc3NTMiXSxbIkxJTSIsIjIwMjYtMDUtMjYiLCJDVVoiLG51bGwsIkpBIiwiNzAzMSJdXV0="
+    }
+  ],
+  "price_insights": {
+    "lowest_price": 350,
+    "price_level": "high",
+    "typical_price_range": {
+      "low_price": 235,
+      "high_price": 315
+    },
+    "price_history": [
+      {
+        "price": 244,
+        "iso_date": "2026-02-01T05:00:00Z"
+      },
+      {
+        "price": 240,
+        "iso_date": "2026-02-02T05:00:00Z"
+      },
+      {
+        "price": 237,
+        "iso_date": "2026-02-03T05:00:00Z"
+      },
+      {
+        "price": 242,
+        "iso_date": "2026-02-04T05:00:00Z"
+      },
+      {
+        "price": 240,
+        "iso_date": "2026-02-05T05:00:00Z"
+      },
+      {
+        "price": 241,
+        "iso_date": "2026-02-06T05:00:00Z"
+      },
+      {
+        "price": 240,
+        "iso_date": "2026-02-07T05:00:00Z"
+      },
+      {
+        "price": 240,
+        "iso_date": "2026-02-08T05:00:00Z"
+      },
+      {
+        "price": 239,
+        "iso_date": "2026-02-09T05:00:00Z"
+      },
+      {
+        "price": 237,
+        "iso_date": "2026-02-10T05:00:00Z"
+      },
+      {
+        "price": 237,
+        "iso_date": "2026-02-11T05:00:00Z"
+      },
+      {
+        "price": 236,
+        "iso_date": "2026-02-12T05:00:00Z"
+      },
+      {
+        "price": 237,
+        "iso_date": "2026-02-13T05:00:00Z"
+      },
+      {
+        "price": 238,
+        "iso_date": "2026-02-14T05:00:00Z"
+      },
+      {
+        "price": 238,
+        "iso_date": "2026-02-15T05:00:00Z"
+      },
+      {
+        "price": 242,
+        "iso_date": "2026-02-16T05:00:00Z"
+      },
+      {
+        "price": 277,
+        "iso_date": "2026-02-17T05:00:00Z"
+      },
+      {
+        "price": 277,
+        "iso_date": "2026-02-18T05:00:00Z"
+      },
+      {
+        "price": 278,
+        "iso_date": "2026-02-19T05:00:00Z"
+      },
+      {
+        "price": 276,
+        "iso_date": "2026-02-20T05:00:00Z"
+      },
+      {
+        "price": 276,
+        "iso_date": "2026-02-21T05:00:00Z"
+      },
+      {
+        "price": 276,
+        "iso_date": "2026-02-22T05:00:00Z"
+      },
+      {
+        "price": 272,
+        "iso_date": "2026-02-23T05:00:00Z"
+      },
+      {
+        "price": 271,
+        "iso_date": "2026-02-24T05:00:00Z"
+      },
+      {
+        "price": 273,
+        "iso_date": "2026-02-25T05:00:00Z"
+      },
+      {
+        "price": 273,
+        "iso_date": "2026-02-26T05:00:00Z"
+      },
+      {
+        "price": 274,
+        "iso_date": "2026-02-27T05:00:00Z"
+      },
+      {
+        "price": 271,
+        "iso_date": "2026-02-28T05:00:00Z"
+      },
+      {
+        "price": 271,
+        "iso_date": "2026-03-01T05:00:00Z"
+      },
+      {
+        "price": 270,
+        "iso_date": "2026-03-02T05:00:00Z"
+      },
+      {
+        "price": 272,
+        "iso_date": "2026-03-03T05:00:00Z"
+      },
+      {
+        "price": 273,
+        "iso_date": "2026-03-04T05:00:00Z"
+      },
+      {
+        "price": 268,
+        "iso_date": "2026-03-05T05:00:00Z"
+      },
+      {
+        "price": 272,
+        "iso_date": "2026-03-06T05:00:00Z"
+      },
+      {
+        "price": 273,
+        "iso_date": "2026-03-07T05:00:00Z"
+      },
+      {
+        "price": 273,
+        "iso_date": "2026-03-08T05:00:00Z"
+      },
+      {
+        "price": 270,
+        "iso_date": "2026-03-09T05:00:00Z"
+      },
+      {
+        "price": 271,
+        "iso_date": "2026-03-10T05:00:00Z"
+      },
+      {
+        "price": 268,
+        "iso_date": "2026-03-11T05:00:00Z"
+      },
+      {
+        "price": 274,
+        "iso_date": "2026-03-12T05:00:00Z"
+      },
+      {
+        "price": 316,
+        "iso_date": "2026-03-13T05:00:00Z"
+      },
+      {
+        "price": 320,
+        "iso_date": "2026-03-14T05:00:00Z"
+      },
+      {
+        "price": 309,
+        "iso_date": "2026-03-15T05:00:00Z"
+      },
+      {
+        "price": 303,
+        "iso_date": "2026-03-16T05:00:00Z"
+      },
+      {
+        "price": 303,
+        "iso_date": "2026-03-17T05:00:00Z"
+      },
+      {
+        "price": 303,
+        "iso_date": "2026-03-18T05:00:00Z"
+      },
+      {
+        "price": 290,
+        "iso_date": "2026-03-19T05:00:00Z"
+      },
+      {
+        "price": 293,
+        "iso_date": "2026-03-20T05:00:00Z"
+      },
+      {
+        "price": 293,
+        "iso_date": "2026-03-21T05:00:00Z"
+      },
+      {
+        "price": 326,
+        "iso_date": "2026-03-22T05:00:00Z"
+      },
+      {
+        "price": 325,
+        "iso_date": "2026-03-23T05:00:00Z"
+      },
+      {
+        "price": 324,
+        "iso_date": "2026-03-24T05:00:00Z"
+      },
+      {
+        "price": 293,
+        "iso_date": "2026-03-25T05:00:00Z"
+      },
+      {
+        "price": 293,
+        "iso_date": "2026-03-26T05:00:00Z"
+      },
+      {
+        "price": 325,
+        "iso_date": "2026-03-27T05:00:00Z"
+      },
+      {
+        "price": 326,
+        "iso_date": "2026-03-28T05:00:00Z"
+      },
+      {
+        "price": 326,
+        "iso_date": "2026-03-29T05:00:00Z"
+      },
+      {
+        "price": 324,
+        "iso_date": "2026-03-30T05:00:00Z"
+      },
+      {
+        "price": 324,
+        "iso_date": "2026-03-31T05:00:00Z"
+      },
+      {
+        "price": 349,
+        "iso_date": "2026-04-01T05:00:00Z"
+      },
+      {
+        "price": 344,
+        "iso_date": "2026-04-02T05:00:00Z"
+      },
+      {
+        "price": 350,
+        "iso_date": "2026-04-03T05:00:00Z"
+      }
+    ]
+  },
+  "airports": [
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "BOG",
+            "name": "El Dorado International Airport"
+          },
+          "city": "Bogotá",
+          "country": "Colombia",
+          "country_code": "CO",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbtcBsGfGa0uo75yD0qTm7U07SGebsTE16mhsldZ-Sf4fNMoLlSMxujfnmzcNxaA3YTMzw8FzgMBU-yA",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqm71KiEEpJ9v4n76TSrywWmNERejtes9mwE5yTpQM1Xp3U5aZJ5HpIaBwbTrH13E97p_h7aB4NA_WFzLykvNRqCKasUfjPwC8QniELRk"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "CUZ",
+            "name": "Alejandro Velasco Astete International Airport"
+          },
+          "city": "Cusco",
+          "country": "Peru",
+          "country_code": "PE",
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsZSbgzEZcM53xMxTbyXQz0ogIHga1fYlowjBZLlKOhSJfLPWRGg1zoTzZhAG5_Z5RZogmx6FdU3RVHQ",
+          "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5Twp2_vxukW3NTBWKcB3ULAI-aUyntKvCiiWjbj0X1NW2Znkk4mKQs8eJcLDk8h8n9fPUxWSmnLDG5blADQEUvSeXVodjiEq5RgnsP_I"
+        }
+      ]
+    }
+  ],
+  "airlines": {
+    "alliances": [
+      {
+        "code": "ONEWORLD",
+        "name": "Oneworld"
+      },
+      {
+        "code": "SKYTEAM",
+        "name": "SkyTeam"
+      },
+      {
+        "code": "STAR_ALLIANCE",
+        "name": "Star Alliance"
+      }
+    ],
+    "airlines": [
+      {
+        "code": "AR",
+        "name": "Aerolineas Argentinas"
+      },
+      {
+        "code": "AM",
+        "name": "Aeromexico"
+      },
+      {
+        "code": "AA",
+        "name": "American"
+      },
+      {
+        "code": "AV",
+        "name": "Avianca"
+      },
+      {
+        "code": "JA",
+        "name": "JetSMART"
+      },
+      {
+        "code": "LA",
+        "name": "LATAM"
+      }
+    ],
+    "hubs": [
+      {
+        "code": "AQP",
+        "name": "Arequipa"
+      },
+      {
+        "code": "CTG",
+        "name": "Cartagena"
+      },
+      {
+        "code": "LPB",
+        "name": "La Paz"
+      },
+      {
+        "code": "LIM",
+        "name": "Lima"
+      },
+      {
+        "code": "MDE",
+        "name": "Medellín"
+      },
+      {
+        "code": "MIA",
+        "name": "Miami"
+      },
+      {
+        "code": "PEM",
+        "name": "Puerto Maldonado"
+      },
+      {
+        "code": "UIO",
+        "name": "Quito"
+      },
+      {
+        "code": "SCL",
+        "name": "Santiago"
+      },
+      {
+        "code": "GRU",
+        "name": "São Paulo"
+      }
+    ]
+  },
+  "baggage_allowance_links": [
+    {
+      "airline_code": "AV",
+      "airline": "Avianca",
+      "url": "https://www.avianca.com/en/information-and-help/baggage/"
+    },
+    {
+      "airline_code": "JA",
+      "airline": "JetSMART",
+      "url": "https://jetsmart.com/us/en/opcionales/"
+    },
+    {
+      "airline_code": "LA",
+      "airline": "LATAM",
+      "url": "https://www.latam.com/en_us/travel-information/baggage/checked-baggage/"
+    }
+  ],
+  "passenger_assistance_links": [
+    {
+      "airline_code": "LA",
+      "airline": "LATAM",
+      "url": "https://www.latamairlines.com/us/en/help-center/faq/special-needs"
+    },
+    {
+      "airline_code": "AV",
+      "airline": "Avianca",
+      "url": "https://www.avianca.com/co/en/antes-de-tu-viaje/necesidades-especiales/"
+    },
+    {
+      "airline_code": "JA",
+      "airline": "JetSMART",
+      "url": "https://jetsmart.com/us/en/PreguntasFrecuentes/home"
+    }
+  ]
+}
